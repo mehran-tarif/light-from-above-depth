@@ -1,0 +1,38 @@
+{
+  "title": "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models (code and per-image results)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tarif, Mehran",
+      "affiliation": "Department of Computer Science, University of Verona, Italy",
+      "orcid": "0009-0003-0951-1800"
+    },
+    {
+      "name": "Moradi, Fatemeh",
+      "affiliation": "Department of Computer Science, University of Verona, Italy",
+      "orcid": "0009-0001-6077-7503"
+    },
+    {
+      "name": "Homaei, Mohammadhossein",
+      "affiliation": "Department of Computer Systems and Telematics Engineering, University of Extremadura, Cáceres, Extremadura, Spain",
+      "orcid": "0000-0002-6108-6632"
+    },
+    {
+      "name": "Quaglia, Davide",
+      "affiliation": "Department of Computer Science, University of Verona, Italy",
+      "orcid": "0000-0002-0775-939X"
+    }
+  ],
+  "keywords": [
+    "monocular depth estimation",
+    "shape from shading",
+    "light-from-above prior",
+    "foundation models",
+    "planetary terrain",
+    "HiRISE",
+    "LROC",
+    "pre-specified analysis"
+  ],
+  "description": "Code and per-image results of the paper \"Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models\": tests, specified in advance in a dated project log, of a light-from-above prior in 21 monocular depth models (plus VGGT-Omega, reported separately) on Mars (HiRISE), Moon (LROC NAC) and Earth (swisstopo) terrain, on renders of the true terrain in which only the light moves, and on synthetic heightfields. No model weights, depth maps or images are included. Code: MIT. Results: CC BY 4.0, except results_vggt_omega/, which is CC BY-NC 4.0 (FAIR Noncommercial Research License). The planetary tiles are a separate dataset record; see DATA.md."
+}

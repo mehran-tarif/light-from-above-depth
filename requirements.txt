@@ -1,0 +1,4 @@
+# Recomputing every number from the result CSVs (final_analysis.py) needs only these (Mac, Python 3.12.13):
+numpy==2.5.5
+scipy==1.18.1
+# Re-running a model needs that model's own package from its official source (see README, "Re-run a model").

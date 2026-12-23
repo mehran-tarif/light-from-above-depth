@@ -1,0 +1,11 @@
+# planetary tiles are a separate dataset record (DATA.md), never committed; no model weights or depth maps
+data/
+models/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+*.npz
+*.npy
+*.pt
+*.safetensors
