@@ -33,7 +33,7 @@ from the per-image results, and the code that produced those results. The planet
 
 ## Tiles
 
-The tiles are published as a separate dataset (DOI: *to be added*). It is described in its `README.md`.
+The tiles are published as a separate dataset, https://doi.org/10.5281/zenodo.25573291. It is described in its `README.md`.
 To re-run a model, unpack it so that `data/hirise/tiles.npz`, `data/hirise_new/tiles.npz` and `data/moon/tiles.npz` sit next
 to the scripts.
 
