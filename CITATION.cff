@@ -21,6 +21,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-0775-939X"
     affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
 version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/mehran-tarif/light-from-above-depth"
 keywords:
   - monocular depth estimation
   - shape from shading
