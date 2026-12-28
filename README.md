@@ -90,7 +90,7 @@ python metadata_check.py          # reads results/sun_azimuth_sites.csv, writes 
 `sun_geometry.py` made `results/sun_azimuth_sites.csv` from the raw source products. It needs rasterio, skyfield and four
 NAIF kernels (de421.bsp, moon_pa_de421_1900-2050.bpc, moon_080317.tf, pck00008.tpc); the analysis itself does not.
 
-## Further exploratory analyses (added after an internal review)
+## Further exploratory analyses (added later)
 
 ```bash
 python robustness.py                                        # -> results/robustness_summary.md
