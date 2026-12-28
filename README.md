@@ -8,7 +8,7 @@ from the per-image results, and the code that produced those results. The planet
 (see `DATA.md`).
 
 - **No model weights and no depth maps are included.** The models are loaded from their official checkpoints (table below).
-- Paper: preprint link to be added.
+- Paper: https://arxiv.org/abs/2612.39485 (arXiv:2612.39485).
 
 ## Contents
 
@@ -144,4 +144,15 @@ hold only correlation scores.
 
 ## Citation
 
-See `CITATION.cff`. The preprint reference will be added here.
+Please cite the paper; `CITATION.cff` holds the same reference.
+
+```bibtex
+@misc{tarif2026upsidedown,
+  title         = {Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models},
+  author        = {Tarif, Mehran and Moradi, Fatemeh and Homaei, Mohammadhossein and Quaglia, Davide},
+  year          = {2026},
+  eprint        = {2612.39485},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.39485}
+}
+```

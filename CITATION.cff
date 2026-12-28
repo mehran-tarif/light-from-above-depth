@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite them as below."
+message: "If you use this code or these results, please cite the paper below."
 title: "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models (code and per-image results)"
 type: software
 license: MIT
@@ -32,3 +32,30 @@ keywords:
   - HiRISE
   - LROC
   - pre-specified analysis
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2612.39485"
+    description: "Paper (arXiv:2612.39485)"
+preferred-citation:
+  type: article
+  title: "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models"
+  authors:
+    - family-names: Tarif
+      given-names: Mehran
+      orcid: "https://orcid.org/0009-0003-0951-1800"
+      affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+    - family-names: Moradi
+      given-names: Fatemeh
+      orcid: "https://orcid.org/0009-0001-6077-7503"
+      affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+    - family-names: Homaei
+      given-names: Mohammadhossein
+      orcid: "https://orcid.org/0000-0002-6108-6632"
+      affiliation: "Department of Computer Systems and Telematics Engineering, University of Extremadura, Cáceres, Extremadura, Spain"
+    - family-names: Quaglia
+      given-names: Davide
+      orcid: "https://orcid.org/0000-0002-0775-939X"
+      affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.39485"
+  url: "https://arxiv.org/abs/2612.39485"
