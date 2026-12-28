@@ -28,6 +28,7 @@ from the per-image results, and the code that produced those results. The planet
 | `centre_covariate.py` | The exploratory analysis behind the pre-registration-7 predictions (reproduces all 21 signs) | MIT |
 | `study2/` | The Earth test (colour aerial images of Switzerland): advance specification, tile coordinates, code and per-image results; see `study2/README.md` | MIT / CC BY 4.0 |
 | `study3/` | The relighting control: renders of the true terrain in which only the light moves; advance specification, code and per-image results; see `study3/README.md` | MIT / CC BY 4.0 |
+| `study4/` | The training-light experiment: 45 networks trained on renders that differ only in the light direction; advance specification, block selection, code and per-image results; see `study4/README.md` | MIT / CC BY 4.0 |
 | `posthoc/` | Post-hoc robustness analyses, not specified in advance: one site or model family left out, net and gross flips, the 180° rotation per model, synthetic probe against true-terrain renders; see `posthoc/README.md` | MIT / CC BY 4.0 |
 | `MANIFEST.sha256` | SHA-256 of every file in this repository | — |
 
@@ -141,6 +142,11 @@ hold only correlation scores.
 - LROC NAC data: NASA/GSFC/Intuitive Machines; data set LRO-L-LROC-5-RDR-V1.0, doi:10.17189/1520341.
 - This work uses VGGT-Omega (Meta FAIR), licensed under the FAIR Noncommercial Research License.
 - Depth Pro 2 builds on DINOv3 (Meta), used under the DINOv3 License.
+
+## Versions
+
+- **1.1.0:** adds `study4/` (training light) and the arXiv reference. The code and results of 1.0.0 are unchanged.
+- **1.0.0:** first release.
 
 ## Citation
 

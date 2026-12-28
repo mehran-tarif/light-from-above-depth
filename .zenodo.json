@@ -34,8 +34,14 @@
     "LROC",
     "pre-specified analysis"
   ],
-  "description": "Code and per-image results of the paper \"Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models\": tests, specified in advance in a dated project log, of a light-from-above prior in 21 monocular depth models (plus VGGT-Omega, reported separately) on Mars (HiRISE), Moon (LROC NAC) and Earth (swisstopo) terrain, on renders of the true terrain in which only the light moves, and on synthetic heightfields. No model weights, depth maps or images are included. Code: MIT. Results: CC BY 4.0, except results_vggt_omega/, which is CC BY-NC 4.0 (FAIR Noncommercial Research License). The planetary tiles are a separate dataset record; see DATA.md.",
+  "description": "Code and per-image results of the paper \"Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models\": tests, specified in advance in a dated project log, of a light-from-above prior in 21 monocular depth models (plus VGGT-Omega, reported separately) on Mars (HiRISE), Moon (LROC NAC) and Earth (swisstopo) terrain, on renders of the true terrain in which only the light moves, and on synthetic heightfields; and a training experiment with 45 networks that tests whether the light direction seen in training sets the prior. No model weights, depth maps or images are included. Code: MIT. Results: CC BY 4.0, except results_vggt_omega/, which is CC BY-NC 4.0 (FAIR Noncommercial Research License). The planetary tiles are a separate dataset record; see DATA.md.",
   "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.39485",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
     {
       "identifier": "10.5281/zenodo.25573291",
       "relation": "isSupplementedBy",

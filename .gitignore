@@ -2,6 +2,9 @@
 data/
 models/
 logs/
+nets/
+rerun/
+generated/
 __pycache__/
 *.pyc
 .DS_Store
